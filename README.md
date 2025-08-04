@@ -9,6 +9,9 @@ This project explores the prediction of gender based on names using open-source 
 - `powerbi/`: Power BI dashboard file (`.pbix`)
 - `images/`: Screenshots of dashboard and results
 
+## Download the dataset
+https://archive.ics.uci.edu/dataset/591/gender+by+name
+
 ## How to Run
 1. Clone this repository.
 2. Open `notebooks/gender_name.ipynb` in Jupyter Notebook or VS Code.
